@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="DB">
+  <DataContextMoniker Name="/DBDataContext" />
+  <nestedChildShapes>
+    <classShape Id="d7d4597c-10cb-4f85-8062-4869871f47ad" absoluteBounds="3.5, 1, 2, 1.3862939453125003">
+      <DataClassMoniker Name="/DBDataContext/Edge" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d797cf4d-4fc5-4f86-a908-26b4fa8e65be" absoluteBounds="3.515, 1.46, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e3e106ae-351c-44ca-8d9c-caf6b2da3604" absoluteBounds="0.75, 0.875, 2, 1.5785953776041663">
+      <DataClassMoniker Name="/DBDataContext/Vertex" />
+      <nestedChildShapes>
+        <elementListCompartment Id="062efd60-9aef-4b29-aac1-2e94a760b4a0" absoluteBounds="0.765, 1.335, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 1.69314697265625); (3.5 : 1.69314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DBDataContext/Vertex/Vertex_Edge" />
+      <nodes>
+        <classShapeMoniker Id="e3e106ae-351c-44ca-8d9c-caf6b2da3604" />
+        <classShapeMoniker Id="d7d4597c-10cb-4f85-8062-4869871f47ad" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 1.28407348632813); (3.5 : 1.28407348632813)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/DBDataContext/Vertex/Vertex_Edge1" />
+      <nodes>
+        <classShapeMoniker Id="e3e106ae-351c-44ca-8d9c-caf6b2da3604" />
+        <classShapeMoniker Id="d7d4597c-10cb-4f85-8062-4869871f47ad" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

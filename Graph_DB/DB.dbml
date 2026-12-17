@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="GraphDB" Class="DBDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\GraphDB.mdf;Integrated Security=True;Connect Timeout=30" SettingsObjectName="Graph_DB.Properties.Settings" SettingsPropertyName="GraphDBConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Edge" Member="Edges">
+    <Type Name="Edge">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Vertex1Id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Vertex2Id" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Vertex_Edge" Member="Vertex" ThisKey="Vertex1Id" OtherKey="Id" Type="Vertex" IsForeignKey="true" />
+      <Association Name="Vertex_Edge1" Member="Vertex1" ThisKey="Vertex2Id" OtherKey="Id" Type="Vertex" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Vertex" Member="Vertexes">
+    <Type Name="Vertex">
+      <Column Name="Id" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="X" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Y" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="Vertex_Edge" Member="Edges" ThisKey="Id" OtherKey="Vertex1Id" Type="Edge" />
+      <Association Name="Vertex_Edge1" Member="Edges1" ThisKey="Id" OtherKey="Vertex2Id" Type="Edge" />
+    </Type>
+  </Table>
+</Database>
